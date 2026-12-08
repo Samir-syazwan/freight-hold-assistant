@@ -33,7 +33,7 @@
 ## 3. Architecture and data flow
 
 ```mermaid
-flowchart LR
+flowchart TB
   subgraph SRC["Sources (local files, read-only; never the legacy DB)"]
     EXP["exports/: LEGACY_* job, container, charge reports<br/>SE16 customs/permit tables, REF tariff & free time"]
     XLS["Ops_Tracker.xlsx"]

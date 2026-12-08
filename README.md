@@ -37,7 +37,48 @@ https://github.com/user-attachments/assets/7907c0fd-da76-4492-bd9e-400c4d6c3d7f
 ## Architecture
 Sources → ingestion / OCR → PostgreSQL → **privacy gateway** → analysis (code) and masked index → local models
 (Ollama: bge-m3, qwen3.5:4b) → validator → staff review → Telegram. Nothing crosses the privacy boundary except
-approved replies to verified chats. Diagram and data flow: [docs/design.md](docs/design.md#3-architecture-and-data-flow).
+approved replies to verified chats. Everything inside the privacy boundary is new; the company had only the
+source files. Details: [docs/design.md](docs/design.md#3-architecture-and-data-flow).
+
+```mermaid
+flowchart TB
+  subgraph SRC["Sources (local files, read-only; never the legacy DB)"]
+    EXP["exports/: LEGACY_* job, container, charge reports<br/>SE16 customs/permit tables, REF tariff & free time"]
+    XLS["Ops_Tracker.xlsx"]
+    EML["Emails (.eml)"]
+    PDF["Text + scanned PDFs<br/>(B/L, INV, PL, K1, ID copies)"]
+    KB["Procedures (current + superseded)<br/>Closed cases"]
+  end
+  TG["Telegram<br/>(overseas service)"]
+  subgraph LOCAL["Company machine: privacy boundary, nothing below leaves except approved replies"]
+    ING["Ingestion + cleaning + linking<br/>(job / B/L / container keys)"]
+    OCR["Local OCR (RapidOCR)<br/>+ field extraction + mismatch check"]
+    PG[("PostgreSQL<br/>raw data + audit log + tickets")]
+    GW["Privacy gateway<br/>masker · default-deny OCR filter<br/>Fernet token vault · allow-list records"]
+    AN["Analysis engine (Python)<br/>causes · timeline · holds · D&D"]
+    RAG["Masked index<br/>ChromaDB + BM25"]
+    subgraph AI["Model zone: sees masked text only"]
+      EMB["bge-m3 embeddings (Ollama)"]
+      LLM["qwen3.5:4b drafts / chatbot (Ollama)"]
+    end
+    VAL["Validator + guardrails<br/>+ ai_traces (prompt version)"]
+    API["FastAPI: server-side RBAC,<br/>rate limits, signed file links"]
+    UI["Streamlit staff UI<br/>(re-identification for staff)"]
+    OUT["Outbox sender<br/>(approved only, once)"]
+    RD[("Redis: limits,<br/>caches, breaker")]
+  end
+  EXP & XLS & EML --> ING --> PG
+  PDF --> OCR --> PG
+  KB --> GW
+  PG --> GW --> AN
+  GW --> RAG <--> EMB
+  AN -- "masked facts" --> LLM --> VAL --> PG
+  RAG --> LLM
+  TG -- "customer message" --> API --> GW
+  PG <--> API <--> UI
+  API --- RD
+  UI -- "approve" --> OUT -- "approved reply" --> TG
+```
 
 ## How to run
 1. **Prerequisites:** Windows/Linux, Python 3.14 (developed and tested on it), Docker Desktop, Ollama, an NVIDIA GPU

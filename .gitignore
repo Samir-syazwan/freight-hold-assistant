@@ -1,0 +1,58 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+
+# Secrets
+.env
+*.key
+
+# Project data and anything derived from it (never publish)
+freight-forwarder-image.tar
+exports/
+company_files/
+data/
+index/
+vault/
+chroma/
+*.eml
+*.pdf
+*.xlsx
+*.csv
+*.db
+logs/raw/
+
+# Local tool settings
+.claude/settings.local.json
+
+# Logs: only masked summaries are published (checked by: python -m app.privacy.publish_check)
+logs/*
+!logs/run_log_masked.md
+!logs/eval_causes.json
+!logs/eval_paraphrase.json
+!logs/eval_synth_docs.json
+!logs/eval_synth_docs_before_rotation_fix.json
+!logs/eval_messages.json
+!logs/eval_messages_before_fixes.json
+!logs/cost_measured.json
+!logs/timing_measured.json
+!logs/leak_test_report.json
+!logs/redaction_verify_report.json
+!logs/load_test_report.json
+!logs/load_test_report_before_fixes.json
+!logs/rag_comparison.json
+!logs/analysis_selfcheck.json
+
+# Course and legacy files (kept locally, not part of the project repository)
+ASSIGNMENT_BRIEF.md
+GRADING_CRITERIA_STUDENT.md
+GITHUB_GUIDE.md
+CLAUDE.md
+docker-compose.yml
+system_start.bat
+# Demo video is uploaded through the GitHub README editor, not committed
+docs/demo/
+
+# Hand-in file (submitted separately)
+SamirSyazwan_Capstone2.txt

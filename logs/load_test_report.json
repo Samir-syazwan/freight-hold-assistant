@@ -1,0 +1,84 @@
+{
+  "run_at": "2026-12-08T06:41:44.493551+00:00",
+  "customer_burst": {
+    "messages_sent": 120,
+    "simulator_accepted": 120,
+    "workers": 3,
+    "drain_seconds": 42.2,
+    "tickets_created": 120,
+    "unique_update_ids": 120,
+    "still_new": 0,
+    "processed_exactly_once": 120,
+    "processed_more_than_once": 0,
+    "by_status": {
+      "Manual reply needed": 54,
+      "Pending review": 66
+    },
+    "drafts_by_kind": {
+      "fallback_template": 43,
+      "fixed_template": 23
+    },
+    "rate_limited_tickets": 21,
+    "model_trace_outcomes": {
+      "circuit_open": 40,
+      "error": 3
+    },
+    "replies_sent_without_approval": 0
+  },
+  "staff_load": {
+    "staff_users": 20,
+    "requests": 600,
+    "wall_seconds": 12.6,
+    "throughput_rps": 47.6,
+    "status_counts": {
+      "200": 600
+    },
+    "latency_ms": {
+      "p50": 339,
+      "p95": 913,
+      "max": 3818
+    },
+    "by_endpoint": {
+      "analysis": {
+        "n": 297,
+        "ok": 297,
+        "p50_ms": 358,
+        "p95_ms": 550
+      },
+      "tickets": {
+        "n": 146,
+        "ok": 146,
+        "p50_ms": 238,
+        "p95_ms": 602
+      },
+      "kb": {
+        "n": 157,
+        "ok": 157,
+        "p50_ms": 345,
+        "p95_ms": 2621
+      }
+    },
+    "single_user_burst": {
+      "requests": 130,
+      "429": 40
+    },
+    "login_brute_force": {
+      "attempts": 15,
+      "401": 10,
+      "429": 5
+    }
+  },
+  "redis_outage": {
+    "analysis_status_codes": [
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "kb_search_status": 200,
+    "kb_found_procedures": 3,
+    "seconds_for_6_requests": 1.0
+  },
+  "cleanup": "removed 120 load-test tickets and all temporary users"
+}

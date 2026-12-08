@@ -1,0 +1,8 @@
+{
+  "redacted_pages": 221,
+  "checked": 69,
+  "id_card_pages_checked": 9,
+  "readable_lines_on_id_pages": 0,
+  "pages_with_readable_pii": 0,
+  "leak_pages": []
+}

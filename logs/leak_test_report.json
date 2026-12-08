@@ -1,0 +1,33 @@
+{
+  "run_at": "2026-12-08T07:36:22.906184+00:00",
+  "items_scanned": 2693,
+  "items_by_source": {
+    "parties": 44,
+    "jobs": 100,
+    "tracker": 94,
+    "emails": 575,
+    "sample_messages": 12,
+    "documents_text": 279,
+    "documents_ocr": 221,
+    "mismatches": 51,
+    "vector_index": 1205,
+    "tickets": 12,
+    "analysis": 100
+  },
+  "known_values_by_type": {
+    "PERSON": 56,
+    "ORG": 44,
+    "EMAIL": 176,
+    "PHONE": 44,
+    "ID": 3,
+    "ADDRESS": 44,
+    "REGNO": 21
+  },
+  "name_parts_checked": 92,
+  "leaks_total": 0,
+  "critical_leaks": 0,
+  "leaks_by_type": {},
+  "leaks_by_source": {},
+  "leak_locations": [],
+  "vault_tokens_added": 1363
+}

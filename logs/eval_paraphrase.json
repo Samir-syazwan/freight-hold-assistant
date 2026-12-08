@@ -1,0 +1,274 @@
+{
+  "cause_items": 26,
+  "detected": 23,
+  "recall": 0.885,
+  "false_signals": 0,
+  "none_items": 4,
+  "none_correct": 4,
+  "rows": [
+    {
+      "text": "Kastam tak setuju dengan kod tarif yang kami isytihar, minta katalog produk.",
+      "expected": "HS_QUERY",
+      "got": [],
+      "regex": [],
+      "ok": false
+    },
+    {
+      "text": "Customs disputes the tariff code we used and wants the technical datasheet.",
+      "expected": "HS_QUERY",
+      "got": [
+        "HS_QUERY"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "The declared price looks too cheap to customs; they want the bank transfer slip.",
+      "expected": "VALUATION_QUERY",
+      "got": [
+        "VALUATION_QUERY"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Kastam kata harga invois terlalu rendah, perlukan bukti pembayaran.",
+      "expected": "VALUATION_QUERY",
+      "got": [
+        "VALUATION_QUERY"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Your box has been picked for inspection by customs officers on Thursday.",
+      "expected": "CUSTOMS_EXAM",
+      "got": [
+        "CUSTOMS_EXAM"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Kontena dipilih untuk pemeriksaan kastam, jadual esok pagi.",
+      "expected": "CUSTOMS_EXAM",
+      "got": [
+        "CUSTOMS_EXAM"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "SIRIM approval still not out, so customs will not release the cargo.",
+      "expected": "PERMIT_PENDING",
+      "got": [],
+      "regex": [],
+      "ok": false
+    },
+    {
+      "text": "Lesen import dari MITI belum keluar lagi, barang tak boleh lepas.",
+      "expected": "PERMIT_PENDING",
+      "got": [
+        "PERMIT_PENDING"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "We are still waiting for your remittance for the import duty and sales tax.",
+      "expected": "DUTY_UNPAID",
+      "got": [
+        "DUTY_UNPAID"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Duti dan cukai jualan belum dibayar, kastam tak release.",
+      "expected": "DUTY_UNPAID",
+      "got": [
+        "DUTY_UNPAID"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Shipping line refuses to issue the delivery order until the freight is paid at origin.",
+      "expected": "DO_HOLD",
+      "got": [
+        "DO_HOLD"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Line tak bagi D/O sebab original B/L belum surrender.",
+      "expected": "DO_HOLD",
+      "got": [],
+      "regex": [],
+      "ok": false
+    },
+    {
+      "text": "Consignee name on the bill of lading differs from the commercial invoice; shipper to correct.",
+      "expected": "DOC_MISMATCH",
+      "got": [
+        "DOC_MISMATCH"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Berat dalam B/L tak sama dengan packing list, perlu pindaan.",
+      "expected": "DOC_MISMATCH",
+      "got": [
+        "DOC_MISMATCH"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "The vessel has been delayed by four days due to weather at the previous port.",
+      "expected": "VESSEL_DELAY",
+      "got": [
+        "VESSEL_DELAY"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Northport yard is packed; gate appointments are backed up for days.",
+      "expected": "CONGESTION",
+      "got": [
+        "CONGESTION"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Warehouse cannot receive goods until next Monday, please hold delivery.",
+      "expected": "CONSIGNEE_NOT_READY",
+      "got": [
+        "CONSIGNEE_NOT_READY"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Our transporter has no prime mover available until Friday.",
+      "expected": "HAULIER_SHORTAGE",
+      "got": [
+        "HAULIER_SHORTAGE"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Lori takde minggu ni, transporter penuh.",
+      "expected": "HAULIER_SHORTAGE",
+      "got": [
+        "HAULIER_SHORTAGE"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Invoice and packing list arrived after closing time for the vessel.",
+      "expected": "LATE_DOCS",
+      "got": [
+        "LATE_DOCS"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Weighbridge ticket not received, terminal rejects gate-in without verified weight.",
+      "expected": "VGM_MISSING",
+      "got": [
+        "VGM_MISSING"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Customs has queried the export declaration form for this booking.",
+      "expected": "K2_QUERY",
+      "got": [
+        "K2_QUERY"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "MPOB export licence still under processing.",
+      "expected": "EXPORT_PERMIT",
+      "got": [
+        "EXPORT_PERMIT"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Carrier bumped our boxes to the following sailing because the ship is full.",
+      "expected": "ROLLED",
+      "got": [
+        "ROLLED"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Depot has run out of empty 40ft containers this week.",
+      "expected": "EMPTY_SHORTAGE",
+      "got": [
+        "EMPTY_SHORTAGE"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Kontena kosong tiada di depot sampai minggu depan.",
+      "expected": "EMPTY_SHORTAGE",
+      "got": [
+        "EMPTY_SHORTAGE"
+      ],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Please confirm the delivery address for next week.",
+      "expected": "NONE",
+      "got": [],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Thank you for the update, noted with thanks.",
+      "expected": "NONE",
+      "got": [],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Can you send the quotation for Rotterdam?",
+      "expected": "NONE",
+      "got": [],
+      "regex": [],
+      "ok": true
+    },
+    {
+      "text": "Happy Deepavali to the whole team!",
+      "expected": "NONE",
+      "got": [],
+      "regex": [],
+      "ok": true
+    }
+  ],
+  "patterns_only": {
+    "cause_items": 26,
+    "detected": 0,
+    "recall": 0.0,
+    "false_signals": 0,
+    "none_items": 4,
+    "none_correct": 4
+  }
+}

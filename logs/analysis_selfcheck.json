@@ -1,0 +1,143 @@
+{
+  "jobs": 100,
+  "dd_vs_billed_lines": {
+    "matches tariff": 113,
+    "storage period not verifiable from evidence": 7,
+    "amount matches but day count in description differs": 1
+  },
+  "dd_vs_invoice_emails": {
+    "matched": 39,
+    "total": 39,
+    "differences": []
+  },
+  "charged_jobs": 58,
+  "charged_jobs_with_cause": 54,
+  "charged_jobs_fully_attributed": 39,
+  "primary_cause_distribution": {
+    "null": 24,
+    "EXPORT_PERMIT": 8,
+    "HS_QUERY": 8,
+    "PERMIT_PENDING": 7,
+    "LATE_DOCS": 6,
+    "DUTY_UNPAID": 6,
+    "DOC_MISMATCH": 5,
+    "VALUATION_QUERY": 5,
+    "K2_QUERY": 4,
+    "ROLLED": 4,
+    "CONSIGNEE_NOT_READY": 4,
+    "DO_HOLD": 4,
+    "CUSTOMS_EXAM": 4,
+    "HAULIER_SHORTAGE": 4,
+    "VGM_MISSING": 3,
+    "CONGESTION": 3,
+    "EMPTY_SHORTAGE": 1
+  },
+  "flags": {
+    "CONFLICTING_REFERENCES": 24,
+    "UNATTRIBUTED_DAYS": 19,
+    "NO_HOLD_FOUND": 18,
+    "INFERRED_PERIOD": 8,
+    "UNDATED_SIGNALS": 6,
+    "NOT_ENOUGH_EVIDENCE": 6,
+    "STORAGE_UNVERIFIED": 4,
+    "OVERLAPPING_CAUSES": 4,
+    "MULTIPLE_CAUSES": 2,
+    "BILLING_DISCREPANCY": 1
+  },
+  "open_jobs": {
+    "EX260094": {
+      "status": "BKD",
+      "primary": "VGM_MISSING",
+      "accruing_total": "580.00",
+      "flags": [
+        "STORAGE_UNVERIFIED"
+      ]
+    },
+    "EX260095": {
+      "status": "BKD",
+      "primary": "LATE_DOCS",
+      "accruing_total": "0.00",
+      "flags": []
+    },
+    "IM260089": {
+      "status": "REL",
+      "primary": "CONGESTION",
+      "accruing_total": "0.00",
+      "flags": [
+        "UNDATED_SIGNALS",
+        "CONFLICTING_REFERENCES"
+      ]
+    },
+    "IM260090": {
+      "status": "HLD",
+      "primary": "DUTY_UNPAID",
+      "accruing_total": "0.00",
+      "flags": [
+        "CONFLICTING_REFERENCES"
+      ]
+    },
+    "IM260091": {
+      "status": "REL",
+      "primary": "HS_QUERY",
+      "accruing_total": "90.00",
+      "flags": [
+        "BILLING_DISCREPANCY"
+      ]
+    },
+    "IM260092": {
+      "status": "OPN",
+      "primary": null,
+      "accruing_total": "0.00",
+      "flags": [
+        "NO_HOLD_FOUND"
+      ]
+    },
+    "IM260093": {
+      "status": "OPN",
+      "primary": null,
+      "accruing_total": "0.00",
+      "flags": [
+        "NO_HOLD_FOUND"
+      ]
+    },
+    "IM260096": {
+      "status": "HLD",
+      "primary": "PERMIT_PENDING",
+      "accruing_total": "0.00",
+      "flags": []
+    },
+    "IM260097": {
+      "status": "HLD",
+      "primary": "DOC_MISMATCH",
+      "accruing_total": "0.00",
+      "flags": [
+        "CONFLICTING_REFERENCES"
+      ]
+    },
+    "IM260098": {
+      "status": "OPN",
+      "primary": null,
+      "accruing_total": "0.00",
+      "flags": [
+        "NO_HOLD_FOUND",
+        "CONFLICTING_REFERENCES"
+      ]
+    },
+    "IM260099": {
+      "status": "OPN",
+      "primary": null,
+      "accruing_total": "0.00",
+      "flags": [
+        "NOT_ENOUGH_EVIDENCE"
+      ]
+    },
+    "IM260100": {
+      "status": "OPN",
+      "primary": null,
+      "accruing_total": "0.00",
+      "flags": [
+        "NO_HOLD_FOUND"
+      ]
+    }
+  }
+}

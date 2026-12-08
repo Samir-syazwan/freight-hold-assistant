@@ -1,0 +1,489 @@
+{
+  "causes": {
+    "n": 38,
+    "correct": 38,
+    "with_cause_label": 24,
+    "cause_correct": 24,
+    "none_label": 9,
+    "none_correct": 9,
+    "invented_cause_on_none": 0,
+    "evidence_dated_for_correct": 24,
+    "conflict_flagged": 2,
+    "conflict_n": 2,
+    "timeline_ordered": 38,
+    "rows": [
+      {
+        "job": "EX260007",
+        "expected": [
+          "EXPORT_PERMIT"
+        ],
+        "got": "EXPORT_PERMIT",
+        "ok": true,
+        "flags": [
+          "UNATTRIBUTED_DAYS",
+          "CONFLICTING_REFERENCES"
+        ],
+        "payer": "Exporter"
+      },
+      {
+        "job": "EX260009",
+        "expected": [
+          "K2_QUERY"
+        ],
+        "got": "K2_QUERY",
+        "ok": true,
+        "flags": [],
+        "payer": "Exporter"
+      },
+      {
+        "job": "EX260015",
+        "expected": [
+          "EXPORT_PERMIT"
+        ],
+        "got": "EXPORT_PERMIT",
+        "ok": true,
+        "flags": [
+          "UNATTRIBUTED_DAYS",
+          "CONFLICTING_REFERENCES"
+        ],
+        "payer": "Exporter"
+      },
+      {
+        "job": "EX260043",
+        "expected": [
+          "EXPORT_PERMIT"
+        ],
+        "got": "EXPORT_PERMIT",
+        "ok": true,
+        "flags": [
+          "UNATTRIBUTED_DAYS",
+          "CONFLICTING_REFERENCES"
+        ],
+        "payer": "Exporter"
+      },
+      {
+        "job": "EX260044",
+        "expected": [
+          "EXPORT_PERMIT"
+        ],
+        "got": "EXPORT_PERMIT",
+        "ok": true,
+        "flags": [
+          "CONFLICTING_REFERENCES"
+        ],
+        "payer": "Exporter"
+      },
+      {
+        "job": "EX260045",
+        "expected": [
+          "VGM_MISSING"
+        ],
+        "got": "VGM_MISSING",
+        "ok": true,
+        "flags": [
+          "CONFLICTING_REFERENCES",
+          "STORAGE_UNVERIFIED"
+        ],
+        "payer": "Exporter"
+      },
+      {
+        "job": "EX260049",
+        "expected": [
+          "LATE_DOCS"
+        ],
+        "got": "LATE_DOCS",
+        "ok": true,
+        "flags": [
+          "UNDATED_SIGNALS"
+        ],
+        "payer": "Exporter"
+      },
+      {
+        "job": "EX260060",
+        "expected": [
+          "NONE"
+        ],
+        "got": "NONE",
+        "ok": true,
+        "flags": [
+          "NO_HOLD_FOUND"
+        ],
+        "payer": null
+      },
+      {
+        "job": "EX260068",
+        "expected": [
+          "EMPTY_SHORTAGE"
+        ],
+        "got": "EMPTY_SHORTAGE",
+        "ok": true,
+        "flags": [],
+        "payer": "Claim from carrier (not the exporter)"
+      },
+      {
+        "job": "EX260086",
+        "expected": [
+          "K2_QUERY"
+        ],
+        "got": "K2_QUERY",
+        "ok": true,
+        "flags": [],
+        "payer": "Exporter"
+      },
+      {
+        "job": "EX260094",
+        "expected": [
+          "VGM_MISSING"
+        ],
+        "got": "VGM_MISSING",
+        "ok": true,
+        "flags": [
+          "STORAGE_UNVERIFIED"
+        ],
+        "payer": "Exporter"
+      },
+      {
+        "job": "EX260095",
+        "expected": [
+          "LATE_DOCS"
+        ],
+        "got": "LATE_DOCS",
+        "ok": true,
+        "flags": [
+          "STORAGE_UNVERIFIED"
+        ],
+        "payer": "Exporter"
+      },
+      {
+        "job": "IM260001",
+        "expected": [
+          "DOC_MISMATCH"
+        ],
+        "got": "DOC_MISMATCH",
+        "ok": true,
+        "flags": [
+          "CONFLICTING_REFERENCES"
+        ],
+        "payer": "Party who made the error, usually the shipper; the line bills the consignee"
+      },
+      {
+        "job": "IM260004",
+        "expected": [
+          "NONE"
+        ],
+        "got": "NONE",
+        "ok": true,
+        "flags": [
+          "NOT_ENOUGH_EVIDENCE",
+          "UNATTRIBUTED_DAYS"
+        ],
+        "payer": null
+      },
+      {
+        "job": "IM260025",
+        "expected": [
+          "PERMIT_PENDING",
+          "DO_HOLD"
+        ],
+        "got": "PERMIT_PENDING",
+        "ok": true,
+        "flags": [
+          "UNDATED_SIGNALS"
+        ],
+        "payer": "Consignee"
+      },
+      {
+        "job": "IM260027",
+        "expected": [
+          "HAULIER_SHORTAGE"
+        ],
+        "got": "HAULIER_SHORTAGE",
+        "ok": true,
+        "flags": [],
+        "payer": "Absorbed by the company only when the company booked the haulier, subject to supervisor approval"
+      },
+      {
+        "job": "IM260032",
+        "expected": [
+          "PERMIT_PENDING",
+          "NONE"
+        ],
+        "got": "PERMIT_PENDING",
+        "ok": true,
+        "flags": [
+          "INFERRED_PERIOD"
+        ],
+        "payer": "Consignee"
+      },
+      {
+        "job": "IM260034",
+        "expected": [
+          "CONGESTION",
+          "NONE"
+        ],
+        "got": "CONGESTION",
+        "ok": true,
+        "flags": [
+          "INFERRED_PERIOD"
+        ],
+        "payer": "Claim from carrier or terminal"
+      },
+      {
+        "job": "IM260035",
+        "expected": [
+          "CUSTOMS_EXAM"
+        ],
+        "got": "CUSTOMS_EXAM",
+        "ok": true,
+        "flags": [],
+        "payer": "Consignee (waiver may be requested from the carrier with the examination report)"
+      },
+      {
+        "job": "IM260037",
+        "expected": [
+          "PERMIT_PENDING",
+          "HS_QUERY"
+        ],
+        "got": "PERMIT_PENDING",
+        "ok": true,
+        "flags": [
+          "OVERLAPPING_CAUSES"
+        ],
+        "payer": "Consignee"
+      },
+      {
+        "job": "IM260053",
+        "expected": [
+          "NONE"
+        ],
+        "got": "NONE",
+        "ok": true,
+        "flags": [
+          "NOT_ENOUGH_EVIDENCE"
+        ],
+        "payer": null
+      },
+      {
+        "job": "IM260054",
+        "expected": [
+          "DO_HOLD",
+          "HS_QUERY"
+        ],
+        "got": "HS_QUERY",
+        "ok": true,
+        "flags": [],
+        "payer": "Consignee"
+      },
+      {
+        "job": "IM260056",
+        "expected": [
+          "NONE"
+        ],
+        "got": "NONE",
+        "ok": true,
+        "flags": [
+          "NOT_ENOUGH_EVIDENCE",
+          "UNATTRIBUTED_DAYS",
+          "CONFLICTING_REFERENCES"
+        ],
+        "payer": null
+      },
+      {
+        "job": "IM260063",
+        "expected": [
+          "HS_QUERY"
+        ],
+        "got": "HS_QUERY",
+        "ok": true,
+        "flags": [
+          "CONFLICTING_REFERENCES"
+        ],
+        "payer": "Consignee"
+      },
+      {
+        "job": "IM260064",
+        "expected": [
+          "NONE"
+        ],
+        "got": "NONE",
+        "ok": true,
+        "flags": [
+          "NO_HOLD_FOUND"
+        ],
+        "payer": null
+      },
+      {
+        "job": "IM260069",
+        "expected": [
+          "CUSTOMS_EXAM"
+        ],
+        "got": "CUSTOMS_EXAM",
+        "ok": true,
+        "flags": [],
+        "payer": "Consignee (waiver may be requested from the carrier with the examination report)"
+      },
+      {
+        "job": "IM260074",
+        "expected": [
+          "NONE"
+        ],
+        "got": "NONE",
+        "ok": true,
+        "flags": [
+          "NOT_ENOUGH_EVIDENCE",
+          "UNATTRIBUTED_DAYS"
+        ],
+        "payer": null
+      },
+      {
+        "job": "IM260081",
+        "expected": [
+          "DUTY_UNPAID"
+        ],
+        "got": "DUTY_UNPAID",
+        "ok": true,
+        "flags": [],
+        "payer": "Consignee"
+      },
+      {
+        "job": "IM260089",
+        "expected": [
+          "CONGESTION",
+          "NONE"
+        ],
+        "got": "CONGESTION",
+        "ok": true,
+        "flags": [
+          "UNDATED_SIGNALS",
+          "CONFLICTING_REFERENCES"
+        ],
+        "payer": "Claim from carrier or terminal"
+      },
+      {
+        "job": "IM260090",
+        "expected": [
+          "DUTY_UNPAID"
+        ],
+        "got": "DUTY_UNPAID",
+        "ok": true,
+        "flags": [
+          "CONFLICTING_REFERENCES"
+        ],
+        "payer": "Consignee"
+      },
+      {
+        "job": "IM260091",
+        "expected": [
+          "HS_QUERY"
+        ],
+        "got": "HS_QUERY",
+        "ok": true,
+        "flags": [
+          "BILLING_DISCREPANCY"
+        ],
+        "payer": "Consignee"
+      },
+      {
+        "job": "IM260092",
+        "expected": [
+          "NONE"
+        ],
+        "got": "NONE",
+        "ok": true,
+        "flags": [
+          "NO_HOLD_FOUND"
+        ],
+        "payer": null
+      },
+      {
+        "job": "IM260093",
+        "expected": [
+          "NONE"
+        ],
+        "got": "NONE",
+        "ok": true,
+        "flags": [
+          "NO_HOLD_FOUND"
+        ],
+        "payer": null
+      },
+      {
+        "job": "IM260096",
+        "expected": [
+          "PERMIT_PENDING"
+        ],
+        "got": "PERMIT_PENDING",
+        "ok": true,
+        "flags": [],
+        "payer": "Consignee"
+      },
+      {
+        "job": "IM260097",
+        "expected": [
+          "DOC_MISMATCH"
+        ],
+        "got": "DOC_MISMATCH",
+        "ok": true,
+        "flags": [
+          "CONFLICTING_REFERENCES"
+        ],
+        "payer": "Party who made the error, usually the shipper; the line bills the consignee"
+      },
+      {
+        "job": "IM260098",
+        "expected": [
+          "PERMIT_PENDING",
+          "NONE"
+        ],
+        "got": "NONE",
+        "ok": true,
+        "flags": [
+          "NO_HOLD_FOUND",
+          "CONFLICTING_REFERENCES"
+        ],
+        "payer": null
+      },
+      {
+        "job": "IM260099",
+        "expected": [
+          "PERMIT_PENDING",
+          "NONE"
+        ],
+        "got": "NONE",
+        "ok": true,
+        "flags": [
+          "NOT_ENOUGH_EVIDENCE"
+        ],
+        "payer": null
+      },
+      {
+        "job": "IM260100",
+        "expected": [
+          "NONE"
+        ],
+        "got": "NONE",
+        "ok": true,
+        "flags": [
+          "NO_HOLD_FOUND"
+        ],
+        "payer": null
+      }
+    ],
+    "accuracy": 1.0
+  },
+  "dd": {
+    "invoice_emails": 39,
+    "invoice_total": 39,
+    "billed_lines": {
+      "matches tariff": 113,
+      "storage period not verifiable from evidence": 7,
+      "amount matches but day count in description differs": 1
+    }
+  },
+  "citations": {
+    "citations_checked": 66,
+    "page_contains_section": 66,
+    "rate": 1.0,
+    "bad": []
+  }
+}

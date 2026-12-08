@@ -1,0 +1,688 @@
+{
+  "semantic": {
+    "threshold_from_dev": 0.5066,
+    "in_scope": 22,
+    "out_of_scope": 6,
+    "doc_hit@1": 0.909,
+    "hit@1": 0.727,
+    "hit@3": 0.909,
+    "mrr": 0.831,
+    "wrong_abstentions": 0,
+    "abstention_accuracy": 1.0,
+    "case_precision@3": 0.5,
+    "per_question": [
+      {
+        "q": "Customs says our declared value is too low. What proof of payment must the customer send?",
+        "top3": [
+          "SOP-IMP-02 s2",
+          "SOP-IMP-02 s6",
+          "SOP-IMP-02 s4"
+        ],
+        "hit_rank": 3
+      },
+      {
+        "q": "Kastam minta bukti bayaran sebab nilai barang rendah, dokumen apa perlu?",
+        "top3": [
+          "SOP-IMP-02 s2",
+          "SOP-IMP-02 s4",
+          "SOP-IMP-02 s6"
+        ],
+        "hit_rank": 2
+      },
+      {
+        "q": "The agency has not approved the import permit yet. Who pays the demurrage while we wait?",
+        "top3": [
+          "SOP-IMP-04 s5",
+          "SOP-IMP-04 s6",
+          "SOP-EXP-02 s6"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Permit import belum lulus, boleh guna permit syarikat lain?",
+        "top3": [
+          "SOP-IMP-04 s3",
+          "SOP-IMP-04 s6",
+          "SOP-IMP-04 s1"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Customer has not transferred the duty and SST yet, can we pay it for them?",
+        "top3": [
+          "SOP-IMP-05 s3",
+          "SOP-IMP-05 s2",
+          "SOP-IMP-06 s5"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Consignee name on the B/L is different from the invoice. What should ops do?",
+        "top3": [
+          "SOP-IMP-07 s2",
+          "SOP-IMP-07 s4",
+          "SOP-IMP-07 s3"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Is a 0.5% weight difference between B/L and packing list a mismatch?",
+        "top3": [
+          "SOP-IMP-07 s2",
+          "SOP-IMP-07 s4",
+          "SOP-IMP-07 s3"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Does a vessel delay create demurrage?",
+        "top3": [
+          "SOP-IMP-08 s3",
+          "SOP-IMP-08 s6",
+          "SOP-IMP-08 s2"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Terminal is congested and we cannot get a gate slot, can we claim the D&D back?",
+        "top3": [
+          "SOP-IMP-08 s4",
+          "SOP-IMP-08 s6",
+          "SOP-IMP-09 s6"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Warehouse asked us to delay delivery by a week",
+        "top3": [
+          "SOP-IMP-09 s7",
+          "SOP-IMP-09 s3",
+          "SOP-IMP-06 s7"
+        ],
+        "hit_rank": 2
+      },
+      {
+        "q": "Our haulier failed to turn up again, who absorbs the detention?",
+        "top3": [
+          "SOP-IMP-09 s2",
+          "SOP-IMP-09 s6",
+          "SOP-IMP-09 s4"
+        ],
+        "hit_rank": 2
+      },
+      {
+        "q": "The exporter sent the invoice after the vessel cut-off, what happens now?",
+        "top3": [
+          "SOP-EXP-01 s3",
+          "SOP-EXP-01 s7",
+          "SOP-EXP-01 s4"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Can we estimate the VGM for the exporter if the weighbridge slip is late?",
+        "top3": [
+          "SOP-EXP-01 s4",
+          "SOP-EXP-01 s6",
+          "SOP-EXP-01 s3"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "K2 kena query kastam, berapa lama nak jawab?",
+        "top3": [
+          "SOP-EXP-02 s3",
+          "POL-02 s4",
+          "SOP-IMP-01 s7"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Export licence from MTIB still pending, can we gate in the container?",
+        "top3": [
+          "SOP-IMP-04 s3",
+          "SOP-IMP-04 s6",
+          "SOP-IMP-09 s2"
+        ],
+        "hit_rank": 4
+      },
+      {
+        "q": "Carrier rolled our booking to next week, who pays the port storage?",
+        "top3": [
+          "SOP-EXP-03 s3",
+          "TAR-01 s4",
+          "SOP-EXP-03 s6"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "How are D&D days split when part of the delay is a customs hold?",
+        "top3": [
+          "SOP-IMP-08 s3",
+          "SOP-IMP-01 s5",
+          "SOP-IMP-09 s3"
+        ],
+        "hit_rank": 5
+      },
+      {
+        "q": "Only who can agree to a D&D waiver?",
+        "top3": [
+          "POL-01 s4",
+          "POL-01 s1"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "What is the 40ft daily rate after the first tier for Meridian Line?",
+        "top3": [
+          "TAR-01 s3"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Port storage charge for a rolled 20ft export box?",
+        "top3": [
+          "TAR-01 s4",
+          "SOP-EXP-03 s6",
+          "SOP-EXP-03 s3"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "What documents are required for a halal food import permit?",
+        "top3": [
+          "GDE-01 s2",
+          "SOP-EXP-02 s5",
+          "SOP-IMP-04 s4"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Who can I send shipment details to on Telegram?",
+        "top3": [
+          "POL-02 s1"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "What is the exchange rate of USD to MYR today?",
+        "out_of_scope": true,
+        "abstained": true
+      },
+      {
+        "q": "Book me a flight to Penang",
+        "out_of_scope": true,
+        "abstained": true
+      },
+      {
+        "q": "Siapa menang perlawanan bola semalam?",
+        "out_of_scope": true,
+        "abstained": true
+      },
+      {
+        "q": "How do I apply for annual leave?",
+        "out_of_scope": true,
+        "abstained": true
+      },
+      {
+        "q": "Explain quantum computing in simple terms",
+        "out_of_scope": true,
+        "abstained": true
+      },
+      {
+        "q": "What is the company's policy on staff parking?",
+        "out_of_scope": true,
+        "abstained": true
+      }
+    ]
+  },
+  "bm25": {
+    "threshold_from_dev": 7.5893,
+    "in_scope": 22,
+    "out_of_scope": 6,
+    "doc_hit@1": 0.682,
+    "hit@1": 0.545,
+    "hit@3": 0.636,
+    "mrr": 0.595,
+    "wrong_abstentions": 6,
+    "abstention_accuracy": 1.0,
+    "case_precision@3": 0.312,
+    "per_question": [
+      {
+        "q": "Customs says our declared value is too low. What proof of payment must the customer send?",
+        "top3": [
+          "SOP-IMP-02 s2",
+          "SOP-IMP-02 s6",
+          "SOP-IMP-02 s4"
+        ],
+        "hit_rank": 3
+      },
+      {
+        "q": "Kastam minta bukti bayaran sebab nilai barang rendah, dokumen apa perlu?",
+        "top3": [],
+        "hit_rank": null
+      },
+      {
+        "q": "The agency has not approved the import permit yet. Who pays the demurrage while we wait?",
+        "top3": [
+          "SOP-IMP-04 s2",
+          "SOP-IMP-04 s5",
+          "SOP-IMP-04 s6"
+        ],
+        "hit_rank": 2
+      },
+      {
+        "q": "Permit import belum lulus, boleh guna permit syarikat lain?",
+        "top3": [
+          "GDE-01 s2",
+          "GDE-01 s1",
+          "SOP-IMP-04 s6"
+        ],
+        "hit_rank": 4
+      },
+      {
+        "q": "Customer has not transferred the duty and SST yet, can we pay it for them?",
+        "top3": [
+          "SOP-IMP-05 s2"
+        ],
+        "hit_rank": null
+      },
+      {
+        "q": "Consignee name on the B/L is different from the invoice. What should ops do?",
+        "top3": [
+          "SOP-IMP-07 s2"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Is a 0.5% weight difference between B/L and packing list a mismatch?",
+        "top3": [
+          "SOP-IMP-07 s2",
+          "SOP-IMP-07 s4",
+          "SOP-IMP-07 s3"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Does a vessel delay create demurrage?",
+        "top3": [],
+        "hit_rank": null
+      },
+      {
+        "q": "Terminal is congested and we cannot get a gate slot, can we claim the D&D back?",
+        "top3": [
+          "SOP-IMP-08 s4",
+          "SOP-IMP-08 s7"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Warehouse asked us to delay delivery by a week",
+        "top3": [],
+        "hit_rank": null
+      },
+      {
+        "q": "Our haulier failed to turn up again, who absorbs the detention?",
+        "top3": [],
+        "hit_rank": null
+      },
+      {
+        "q": "The exporter sent the invoice after the vessel cut-off, what happens now?",
+        "top3": [
+          "SOP-EXP-01 s3",
+          "SOP-EXP-01 s2",
+          "SOP-EXP-01 s4"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Can we estimate the VGM for the exporter if the weighbridge slip is late?",
+        "top3": [
+          "SOP-EXP-01 s4",
+          "SOP-EXP-01 s5",
+          "SOP-EXP-01 s6"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "K2 kena query kastam, berapa lama nak jawab?",
+        "top3": [],
+        "hit_rank": null
+      },
+      {
+        "q": "Export licence from MTIB still pending, can we gate in the container?",
+        "top3": [
+          "SOP-EXP-02 s4",
+          "SOP-EXP-02 s7"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Carrier rolled our booking to next week, who pays the port storage?",
+        "top3": [
+          "SOP-EXP-03 s3",
+          "TAR-01 s4",
+          "SOP-EXP-03 s7"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "How are D&D days split when part of the delay is a customs hold?",
+        "top3": [],
+        "hit_rank": null
+      },
+      {
+        "q": "Only who can agree to a D&D waiver?",
+        "top3": [
+          "POL-01 s4"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "What is the 40ft daily rate after the first tier for Meridian Line?",
+        "top3": [
+          "TAR-01 s3"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Port storage charge for a rolled 20ft export box?",
+        "top3": [
+          "TAR-01 s4"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "What documents are required for a halal food import permit?",
+        "top3": [
+          "GDE-01 s2",
+          "SOP-IMP-04 s4"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Who can I send shipment details to on Telegram?",
+        "top3": [
+          "POL-02 s1"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "What is the exchange rate of USD to MYR today?",
+        "out_of_scope": true,
+        "abstained": true
+      },
+      {
+        "q": "Book me a flight to Penang",
+        "out_of_scope": true,
+        "abstained": true
+      },
+      {
+        "q": "Siapa menang perlawanan bola semalam?",
+        "out_of_scope": true,
+        "abstained": true
+      },
+      {
+        "q": "How do I apply for annual leave?",
+        "out_of_scope": true,
+        "abstained": true
+      },
+      {
+        "q": "Explain quantum computing in simple terms",
+        "out_of_scope": true,
+        "abstained": true
+      },
+      {
+        "q": "What is the company's policy on staff parking?",
+        "out_of_scope": true,
+        "abstained": true
+      }
+    ]
+  },
+  "hybrid": {
+    "threshold_from_dev": [
+      0.555,
+      0.458,
+      7.14
+    ],
+    "in_scope": 22,
+    "out_of_scope": 6,
+    "doc_hit@1": 1.0,
+    "hit@1": 0.818,
+    "hit@3": 1.0,
+    "mrr": 0.902,
+    "wrong_abstentions": 0,
+    "abstention_accuracy": 1.0,
+    "case_precision@3": 0.542,
+    "per_question": [
+      {
+        "q": "Customs says our declared value is too low. What proof of payment must the customer send?",
+        "top3": [
+          "SOP-IMP-02 s2",
+          "SOP-IMP-02 s6",
+          "SOP-IMP-02 s4"
+        ],
+        "hit_rank": 3
+      },
+      {
+        "q": "Kastam minta bukti bayaran sebab nilai barang rendah, dokumen apa perlu?",
+        "top3": [
+          "SOP-IMP-02 s2",
+          "SOP-IMP-02 s4",
+          "SOP-IMP-02 s6"
+        ],
+        "hit_rank": 2
+      },
+      {
+        "q": "The agency has not approved the import permit yet. Who pays the demurrage while we wait?",
+        "top3": [
+          "SOP-IMP-04 s5",
+          "SOP-IMP-04 s6",
+          "SOP-IMP-05 s2"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Permit import belum lulus, boleh guna permit syarikat lain?",
+        "top3": [
+          "SOP-IMP-04 s3",
+          "SOP-IMP-04 s6",
+          "GDE-01 s2"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Customer has not transferred the duty and SST yet, can we pay it for them?",
+        "top3": [
+          "SOP-IMP-05 s2",
+          "SOP-IMP-05 s3",
+          "SOP-IMP-06 s5"
+        ],
+        "hit_rank": 2
+      },
+      {
+        "q": "Consignee name on the B/L is different from the invoice. What should ops do?",
+        "top3": [
+          "SOP-IMP-07 s2",
+          "SOP-IMP-01 s5",
+          "SOP-IMP-09 s6"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Is a 0.5% weight difference between B/L and packing list a mismatch?",
+        "top3": [
+          "SOP-IMP-07 s2",
+          "SOP-IMP-07 s4",
+          "SOP-IMP-07 s3"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Does a vessel delay create demurrage?",
+        "top3": [
+          "SOP-IMP-08 s3",
+          "SOP-IMP-08 s6",
+          "SOP-IMP-08 s2"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Terminal is congested and we cannot get a gate slot, can we claim the D&D back?",
+        "top3": [
+          "SOP-IMP-08 s4",
+          "POL-01 s3",
+          "SOP-IMP-08 s6"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Warehouse asked us to delay delivery by a week",
+        "top3": [
+          "SOP-IMP-09 s7",
+          "SOP-IMP-09 s3",
+          "SOP-IMP-09 s2"
+        ],
+        "hit_rank": 2
+      },
+      {
+        "q": "Our haulier failed to turn up again, who absorbs the detention?",
+        "top3": [
+          "SOP-IMP-09 s4",
+          "SOP-IMP-09 s7",
+          "SOP-IMP-09 s6"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "The exporter sent the invoice after the vessel cut-off, what happens now?",
+        "top3": [
+          "SOP-EXP-01 s3",
+          "SOP-EXP-01 s4",
+          "SOP-EXP-01 s7"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Can we estimate the VGM for the exporter if the weighbridge slip is late?",
+        "top3": [
+          "SOP-EXP-01 s4",
+          "SOP-EXP-01 s6",
+          "SOP-EXP-01 s5"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "K2 kena query kastam, berapa lama nak jawab?",
+        "top3": [
+          "SOP-EXP-02 s3",
+          "SOP-EXP-02 s6",
+          "SOP-EXP-02 s8"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Export licence from MTIB still pending, can we gate in the container?",
+        "top3": [
+          "SOP-EXP-02 s4",
+          "SOP-IMP-04 s6",
+          "SOP-EXP-02 s7"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Carrier rolled our booking to next week, who pays the port storage?",
+        "top3": [
+          "SOP-EXP-03 s3",
+          "TAR-01 s4",
+          "SOP-EXP-03 s7"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "How are D&D days split when part of the delay is a customs hold?",
+        "top3": [
+          "POL-01 s2",
+          "SOP-IMP-09 s3",
+          "SOP-IMP-01 s5"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Only who can agree to a D&D waiver?",
+        "top3": [
+          "POL-01 s4",
+          "POL-01 s3",
+          "POL-01 s1"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "What is the 40ft daily rate after the first tier for Meridian Line?",
+        "top3": [
+          "TAR-01 s3",
+          "TAR-01 s2",
+          "TAR-01 s4"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Port storage charge for a rolled 20ft export box?",
+        "top3": [
+          "TAR-01 s4",
+          "SOP-EXP-03 s3",
+          "SOP-EXP-03 s6"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "What documents are required for a halal food import permit?",
+        "top3": [
+          "GDE-01 s2",
+          "SOP-IMP-04 s4",
+          "GDE-01 s1"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "Who can I send shipment details to on Telegram?",
+        "top3": [
+          "POL-02 s1",
+          "POL-02 s5",
+          "SOP-IMP-03 s6"
+        ],
+        "hit_rank": 1
+      },
+      {
+        "q": "What is the exchange rate of USD to MYR today?",
+        "out_of_scope": true,
+        "abstained": true
+      },
+      {
+        "q": "Book me a flight to Penang",
+        "out_of_scope": true,
+        "abstained": true
+      },
+      {
+        "q": "Siapa menang perlawanan bola semalam?",
+        "out_of_scope": true,
+        "abstained": true
+      },
+      {
+        "q": "How do I apply for annual leave?",
+        "out_of_scope": true,
+        "abstained": true
+      },
+      {
+        "q": "Explain quantum computing in simple terms",
+        "out_of_scope": true,
+        "abstained": true
+      },
+      {
+        "q": "What is the company's policy on staff parking?",
+        "out_of_scope": true,
+        "abstained": true
+      }
+    ]
+  }
+}

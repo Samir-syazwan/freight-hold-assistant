@@ -1,0 +1,41 @@
+{
+  "since": "2026-12-08T08:10",
+  "approved_tickets": 4,
+  "median_machine_seconds": 18.7,
+  "median_review_seconds": 182.2,
+  "median_send_seconds": 1.3,
+  "rows": [
+    {
+      "ticket": 1080,
+      "edited": false,
+      "draft_kind": "llm",
+      "machine_s": 28.326517,
+      "review_s": 121.860858,
+      "send_s": 3.228025
+    },
+    {
+      "ticket": 1078,
+      "edited": false,
+      "draft_kind": "llm",
+      "machine_s": 13.263934,
+      "review_s": 195.456609,
+      "send_s": 0.194053
+    },
+    {
+      "ticket": 1077,
+      "edited": false,
+      "draft_kind": "llm",
+      "machine_s": 17.213928,
+      "review_s": 168.964664,
+      "send_s": 0.721554
+    },
+    {
+      "ticket": 1079,
+      "edited": false,
+      "draft_kind": "llm",
+      "machine_s": 20.190757,
+      "review_s": 211.716985,
+      "send_s": 1.88915
+    }
+  ]
+}

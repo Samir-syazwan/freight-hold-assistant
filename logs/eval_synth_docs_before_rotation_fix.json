@@ -1,0 +1,495 @@
+{
+  "sets": 24,
+  "segmentation": {
+    "bundles": 24,
+    "correct": 16
+  },
+  "classification": {
+    "pages": 72,
+    "correct": 63
+  },
+  "rotated_pages": {
+    "n": 36,
+    "classified": 27
+  },
+  "fields": {
+    "text": {
+      "BL.bl_no": "24/24",
+      "BL.consignee": "24/24",
+      "BL.gross_kg": "24/24",
+      "BL.packages": "24/24",
+      "INV.buyer": "24/24",
+      "INV.invoice_no": "24/24",
+      "INV.total_qty": "24/24",
+      "K1.bl_no": "24/24",
+      "K1.form_no": "24/24",
+      "K1.party": "24/24",
+      "K1.quantity": "24/24",
+      "PL.bl_no": "24/24",
+      "PL.consignee": "24/24",
+      "PL.gross_kg": "24/24",
+      "PL.total_cartons": "24/24"
+    },
+    "text_overall": 1.0,
+    "ocr": {
+      "BL.bl_no": "17/24",
+      "BL.consignee": "16/24",
+      "BL.gross_kg": "16/24",
+      "BL.packages": "17/24",
+      "INV.buyer": "24/24",
+      "INV.invoice_no": "24/24",
+      "INV.total_qty": "23/24",
+      "K1.bl_no": "24/24",
+      "K1.form_no": "24/24",
+      "K1.party": "24/24",
+      "K1.quantity": "24/24",
+      "PL.bl_no": "22/24",
+      "PL.consignee": "22/24",
+      "PL.gross_kg": "21/24",
+      "PL.total_cartons": "22/24"
+    },
+    "ocr_overall": 0.889
+  },
+  "mismatch": {
+    "text": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "cosmetic_fp": 0,
+      "ocr_uncertain": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "ocr": {
+      "tp": 7,
+      "fp": 1,
+      "fn": 3,
+      "cosmetic_fp": 0,
+      "ocr_uncertain": 2,
+      "precision": 0.875,
+      "recall": 0.7
+    }
+  },
+  "errors": [
+    {
+      "set": 0,
+      "issue": "ocr field INV.total_qty",
+      "got": "580",
+      "want": "1245"
+    },
+    {
+      "set": 0,
+      "mode": "ocr",
+      "issue": "mismatch",
+      "perturb": null,
+      "expected": [],
+      "found_real": [
+        "quantity"
+      ],
+      "found_uncertain": []
+    },
+    {
+      "set": 2,
+      "mode": "ocr",
+      "issue": "mismatch",
+      "perturb": "party",
+      "expected": [
+        "party"
+      ],
+      "found_real": [],
+      "found_uncertain": [
+        "party"
+      ]
+    },
+    {
+      "set": 3,
+      "issue": "bundle split",
+      "got": [
+        "UNKNOWN",
+        "INV",
+        "PL"
+      ],
+      "rotations": [
+        180,
+        270,
+        0
+      ]
+    },
+    {
+      "set": 3,
+      "issue": "ocr field BL.consignee",
+      "got": "None",
+      "want": "Jasa Industries Sdn Bhd"
+    },
+    {
+      "set": 3,
+      "issue": "ocr field BL.packages",
+      "got": "None",
+      "want": "97"
+    },
+    {
+      "set": 3,
+      "issue": "ocr field BL.gross_kg",
+      "got": "None",
+      "want": "2626.3"
+    },
+    {
+      "set": 3,
+      "issue": "ocr field BL.bl_no",
+      "got": "None",
+      "want": "PLCN26938637"
+    },
+    {
+      "set": 3,
+      "mode": "ocr",
+      "issue": "mismatch",
+      "perturb": "gross_weight",
+      "expected": [
+        "gross_weight"
+      ],
+      "found_real": [],
+      "found_uncertain": []
+    },
+    {
+      "set": 4,
+      "issue": "bundle split",
+      "got": [
+        "UNKNOWN",
+        "INV",
+        "PL"
+      ],
+      "rotations": [
+        270,
+        0,
+        0
+      ]
+    },
+    {
+      "set": 4,
+      "issue": "ocr field BL.consignee",
+      "got": "None",
+      "want": "Gemersik Logistik Sdn Bhd"
+    },
+    {
+      "set": 4,
+      "issue": "ocr field BL.packages",
+      "got": "None",
+      "want": "15"
+    },
+    {
+      "set": 4,
+      "issue": "ocr field BL.gross_kg",
+      "got": "None",
+      "want": "586.8"
+    },
+    {
+      "set": 4,
+      "issue": "ocr field BL.bl_no",
+      "got": "None",
+      "want": "PLCN26428894"
+    },
+    {
+      "set": 4,
+      "mode": "ocr",
+      "issue": "mismatch",
+      "perturb": "packages",
+      "expected": [
+        "packages"
+      ],
+      "found_real": [],
+      "found_uncertain": []
+    },
+    {
+      "set": 8,
+      "issue": "bundle split",
+      "got": [
+        "UNKNOWN",
+        "INV"
+      ],
+      "rotations": [
+        90,
+        180,
+        270
+      ]
+    },
+    {
+      "set": 8,
+      "issue": "ocr field BL.consignee",
+      "got": "None",
+      "want": "Cendana Elektrik Sdn Bhd"
+    },
+    {
+      "set": 8,
+      "issue": "ocr field BL.packages",
+      "got": "None",
+      "want": "47"
+    },
+    {
+      "set": 8,
+      "issue": "ocr field BL.gross_kg",
+      "got": "None",
+      "want": "1434.8"
+    },
+    {
+      "set": 8,
+      "issue": "ocr field BL.bl_no",
+      "got": "None",
+      "want": "PLCN26656367"
+    },
+    {
+      "set": 8,
+      "issue": "ocr field PL.consignee",
+      "got": "None",
+      "want": "Cendana Elektrik Sdn Bhd"
+    },
+    {
+      "set": 8,
+      "issue": "ocr field PL.total_cartons",
+      "got": "None",
+      "want": "47"
+    },
+    {
+      "set": 8,
+      "issue": "ocr field PL.gross_kg",
+      "got": "None",
+      "want": "1434.8"
+    },
+    {
+      "set": 8,
+      "issue": "ocr field PL.bl_no",
+      "got": "None",
+      "want": "PLCN26656367"
+    },
+    {
+      "set": 9,
+      "issue": "bundle split",
+      "got": [
+        "UNKNOWN",
+        "INV",
+        "PL"
+      ],
+      "rotations": [
+        180,
+        270,
+        0
+      ]
+    },
+    {
+      "set": 9,
+      "issue": "ocr field BL.consignee",
+      "got": "None",
+      "want": "Intan Industries Sdn Bhd"
+    },
+    {
+      "set": 9,
+      "issue": "ocr field BL.packages",
+      "got": "None",
+      "want": "97"
+    },
+    {
+      "set": 9,
+      "issue": "ocr field BL.gross_kg",
+      "got": "None",
+      "want": "3371.0"
+    },
+    {
+      "set": 9,
+      "issue": "ocr field BL.bl_no",
+      "got": "None",
+      "want": "PLCN26316006"
+    },
+    {
+      "set": 10,
+      "issue": "bundle split",
+      "got": [
+        "UNKNOWN",
+        "INV",
+        "PL"
+      ],
+      "rotations": [
+        270,
+        0,
+        0
+      ]
+    },
+    {
+      "set": 10,
+      "issue": "ocr field BL.consignee",
+      "got": "None",
+      "want": "Firdaus Trading Sdn Bhd"
+    },
+    {
+      "set": 10,
+      "issue": "ocr field BL.packages",
+      "got": "None",
+      "want": "78"
+    },
+    {
+      "set": 10,
+      "issue": "ocr field BL.gross_kg",
+      "got": "None",
+      "want": "1251.1"
+    },
+    {
+      "set": 10,
+      "issue": "ocr field BL.bl_no",
+      "got": "None",
+      "want": "PLCN26138250"
+    },
+    {
+      "set": 11,
+      "issue": "ocr field PL.gross_kg",
+      "got": "None",
+      "want": "1405.9"
+    },
+    {
+      "set": 11,
+      "mode": "ocr",
+      "issue": "mismatch",
+      "perturb": "party",
+      "expected": [
+        "party"
+      ],
+      "found_real": [],
+      "found_uncertain": [
+        "party"
+      ]
+    },
+    {
+      "set": 15,
+      "issue": "bundle split",
+      "got": [
+        "UNKNOWN",
+        "INV",
+        "PL"
+      ],
+      "rotations": [
+        180,
+        270,
+        0
+      ]
+    },
+    {
+      "set": 15,
+      "issue": "ocr field BL.consignee",
+      "got": "None",
+      "want": "Laksa Supplies Sdn Bhd"
+    },
+    {
+      "set": 15,
+      "issue": "ocr field BL.packages",
+      "got": "None",
+      "want": "91"
+    },
+    {
+      "set": 15,
+      "issue": "ocr field BL.gross_kg",
+      "got": "None",
+      "want": "2997.7"
+    },
+    {
+      "set": 15,
+      "issue": "ocr field BL.bl_no",
+      "got": "None",
+      "want": "PLCN26383030"
+    },
+    {
+      "set": 16,
+      "issue": "ocr field BL.consignee",
+      "got": "None",
+      "want": "Firdaus Logistik Sdn Bhd"
+    },
+    {
+      "set": 16,
+      "issue": "ocr field BL.gross_kg",
+      "got": "None",
+      "want": "990.3"
+    },
+    {
+      "set": 19,
+      "issue": "bundle split",
+      "got": [
+        "BL",
+        "INV"
+      ],
+      "rotations": [
+        0,
+        90,
+        180
+      ]
+    },
+    {
+      "set": 19,
+      "issue": "ocr field PL.consignee",
+      "got": "None",
+      "want": "Gemersik Supplies Sdn Bhd"
+    },
+    {
+      "set": 19,
+      "issue": "ocr field PL.total_cartons",
+      "got": "None",
+      "want": "71"
+    },
+    {
+      "set": 19,
+      "issue": "ocr field PL.gross_kg",
+      "got": "None",
+      "want": "2595.0"
+    },
+    {
+      "set": 19,
+      "issue": "ocr field PL.bl_no",
+      "got": "None",
+      "want": "PLCN26445129"
+    },
+    {
+      "set": 20,
+      "issue": "bundle split",
+      "got": [
+        "UNKNOWN",
+        "INV",
+        "PL"
+      ],
+      "rotations": [
+        90,
+        180,
+        270
+      ]
+    },
+    {
+      "set": 20,
+      "issue": "ocr field BL.consignee",
+      "got": "None",
+      "want": "Embun Tekstil Holdings Sdn Bhd"
+    },
+    {
+      "set": 20,
+      "issue": "ocr field BL.packages",
+      "got": "None",
+      "want": "29"
+    },
+    {
+      "set": 20,
+      "issue": "ocr field BL.gross_kg",
+      "got": "None",
+      "want": "542.7"
+    },
+    {
+      "set": 20,
+      "issue": "ocr field BL.bl_no",
+      "got": "None",
+      "want": "PLCN26863258"
+    },
+    {
+      "set": 20,
+      "mode": "ocr",
+      "issue": "mismatch",
+      "perturb": "party",
+      "expected": [
+        "party"
+      ],
+      "found_real": [],
+      "found_uncertain": []
+    }
+  ]
+}

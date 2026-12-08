@@ -31,7 +31,11 @@ question (`docs/time_saved.md`), and answers are often wrong. The job system sto
   a second labeller for the evaluation.
 
 ## Demo video
-https://github.com/user-attachments/assets/7907c0fd-da76-4492-bd9e-400c4d6c3d7f
+[demo.webm](https://github.com/user-attachments/assets/abccba6e-bbdc-4404-981b-ffc95c310829)
+
+## Telegram demo video
+[telegram_demo.webm](https://github.com/user-attachments/assets/9db6c669-7b4d-4bf9-8cd2-1148cf70ab86)
+
 
 
 ## Architecture
